@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <style>
+      .parent {
+        border: 5px solid red;
+        width: 200px;
+        height: 100px;
+        background-color: green;
+        position: relative;
+      }
+      .child {
+        border: 3px solid white;
+        width: 30%;
+        height: 20%;
+        left: 0px;
+        top: 0px;
+        position: absolute;
+      }
+      .child1 {
+        border: 3px solid white;
+        width: 30%;
+        height: 20%;
+        left: 0px;
+        bottom: 0px;
+        position: absolute;
+      }
+      .child2 {
+        border: 3px solid white;
+        width: 30%;
+        height: 20%;
+        right: 0px;
+        bottom: 0px;
+        position: absolute;
+      }
+      .child3 {
+        border: 3px solid white;
+        width: 30%;
+        height: 20%;
+        right: 0px;
+        top: 0px;
+        position: absolute;
+      }
+      child4 {
+        border: 3px solid white;
+        width: 25%;
+        height: 25%;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        position: absolute;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="parent">
+      <div class="child">topleft</div>
+      <div class="child1">bottomleft</div>
+      <div class="child2">bottomright</div>
+      <div class="child3">topright</div>
+      <div class="child4">center</div>
+    </div>
+  </body>
+</html>

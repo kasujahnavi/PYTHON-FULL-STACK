@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+
+    <style>
+      .parent {
+        width: 300px;
+        height: 300px;
+        border: 3px solid red;
+        background-color: black;
+        position: relative;
+      }
+      .child {
+        width: 40%;
+        height: 40%;
+        border: 3px solid rgb(82, 25, 25);
+        background-color: bisque;
+        position: absolute;
+        /* left: 50%;
+        top: 50%;*/
+        left: 20px;
+        bottom: 0px;
+        transform: translate(-50%, -50%);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="parent">
+      <div class="child"></div>
+    </div>
+  </body>
+</html>

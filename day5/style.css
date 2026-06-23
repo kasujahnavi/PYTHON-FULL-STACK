@@ -1,0 +1,14 @@
+div.section1 {
+  color: blue;
+  background-color: rgb(226, 43, 162);
+}
+div.section2 {
+  color: rgb(224, 26, 26);
+  background-color: rgb(110, 156, 37);
+}
+.section1 h1 {
+  color: green;
+}
+.section2 h1 {
+  color: yellow;
+}
